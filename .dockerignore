@@ -1,0 +1,8 @@
+
+.git
+.agent
+.shared
+.DS_Store
+*.log
+README.md
+CONFIG.md

@@ -1,0 +1,12 @@
+
+version: '3'
+
+services:
+  web:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - ./script.js:/usr/share/nginx/html/script.js # 允许修改配置而不必重新构建
+    restart: always
+    container_name: g3image-web
